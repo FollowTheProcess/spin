@@ -1,6 +1,6 @@
 module go.followtheprocess.codes/spin
 
-go 1.26.0
+go 1.27.0
 
 require (
 	go.followtheprocess.codes/hue v1.2.0
